@@ -1,0 +1,6 @@
+{
+  "name": "Product Comparison Widget",
+  "description": "An interactive side-by-side product comparison widget with specification toggle, inspired by premium e-commerce experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
